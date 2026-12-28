@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0D0D">
+<title>Панель управления клубом</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="clubc"><img id="clubImg" alt=""><div><b>Cyber Arena</b><span>Чиланзар, 9-квартал</span></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div class="shift-mini" id="shiftMini"></div>
+      <div class="hint" style="padding:0 6px">Данные хранятся в этом браузере. <a href="#" id="resetDemo">Сбросить</a></div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div><h1 id="title">Зал</h1><div class="sub" id="subtitle"></div></div>
+      <div class="grow"></div>
+      <div class="search" id="searchBox"><input id="gsearch" placeholder="Поиск: ПК, клиент, телефон"></div>
+      <button class="pill on" id="netBtn" title="Нажмите, чтобы проверить работу без интернета"></button>
+      <div class="lang"><button data-lang="ru" class="active">RU</button><button data-lang="uz">UZ</button></div>
+      <div class="clock" id="clock"></div>
+      <div class="avatar" title="Администратор: Азиз">А</div>
+    </header>
+    <div class="content" id="content">
+      <div class="banner" id="offBanner"><span id="offIc"></span><div><b>Нет интернета, клуб работает в обычном режиме.</b> Сеансы, касса и бар идут через сервер клуба. Click, Payme и Uzum временно недоступны. Операций ждут отправки: <b id="queueN">0</b></div></div>
+      <div id="view"></div>
+    </div>
+  </div>
+</div>
+<div class="drawer" id="drawer"><div class="dr-h"><h2 id="drTitle"></h2><button class="x" data-close-drawer aria-label="Закрыть"></button></div><div class="dr-b" id="drBody"></div></div>
+<div class="mback" id="mback"><div class="modal" id="modal"></div></div>
+<div class="toasts" id="toasts"></div>
+<div class="tip" id="tip"></div>
+<div id="printArea" style="display:none"></div>
+
+<script src="js/shared/storage.js"></script>
+<script src="js/shared/images.js"></script>
+<script src="js/shared/kit.js"></script>
+<script src="assets/models/models.js"></script>
+<script src="js/vendor/hall3d.bundle.js"></script>
+<script src="js/admin/init.js"></script>
+<script src="js/admin/i18n.js"></script>
+<script src="js/admin/data.js"></script>
+<script src="js/admin/ui.js"></script>
+<script src="js/admin/receipt.js"></script>
+<script src="js/admin/navigation.js"></script>
+<script src="js/admin/pictures.js"></script>
+<script src="js/admin/hall-3d.js"></script>
+<script src="js/admin/hall.js"></script>
+<script src="js/admin/bookings.js"></script>
+<script src="js/admin/cash.js"></script>
+<script src="js/admin/bar.js"></script>
+<script src="js/admin/clients.js"></script>
+<script src="js/admin/tariffs.js"></script>
+<script src="js/admin/reports.js"></script>
+<script src="js/admin/settings.js"></script>
+<script src="js/admin/computers.js"></script>
+<script src="js/admin/floor-map.js"></script>
+<script src="js/admin/network-search.js"></script>
+<script src="js/admin/timers.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080B0B">
+<title>Приложение для игроков компьютерных клубов</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+<div class="stage">
+  <div class="phone"><div class="screen" id="screen">
+    <div class="island"></div>
+    <div class="statusbar"><span id="sbTime">9:41</span><span class="ic"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#fff"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="#fff"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#fff"/></svg><svg width="16" height="12" viewBox="0 0 24 18" fill="none" stroke="#fff" stroke-width="2.6"><path d="M2 6a15 15 0 0 1 20 0M5.5 9.5a10 10 0 0 1 13 0M9 13a5 5 0 0 1 6 0"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" stroke="#fff" fill="none" opacity=".5"/><rect x="2" y="2" width="17" height="8" rx="2" fill="#fff"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="#fff" opacity=".5"/></svg></span></div>
+    <div class="pages" id="pages"></div>
+    <button class="cartbar" id="cartbar"></button>
+    <nav class="tabbar" id="tabbar"></nav>
+    <div class="selbar" id="selbar"></div>
+    <div class="sback" id="sback"></div>
+    <div class="sheet" id="sheet"></div>
+    <div class="toastx" id="toast" role="status"></div>
+  </div></div>
+</div>
+
+<script src="js/shared/storage.js"></script>
+<script src="js/shared/images.js"></script>
+<script src="js/shared/kit.js"></script>
+<script src="assets/models/models.js"></script>
+<script src="js/vendor/hall3d.bundle.js"></script>
+<script src="js/mobile/i18n.js"></script>
+<script src="js/mobile/data.js"></script>
+<script src="js/mobile/router.js"></script>
+<script src="js/mobile/sheet.js"></script>
+<script src="js/mobile/pages.js"></script>
+<script src="js/mobile/bar.js"></script>
+<script src="js/mobile/timers.js"></script>
+</body>
+</html>

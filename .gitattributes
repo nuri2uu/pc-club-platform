@@ -1,0 +1,3 @@
+# Собранные библиотеки и данные не считаются кодом проекта
+js/vendor/** linguist-vendored
+assets/** linguist-vendored

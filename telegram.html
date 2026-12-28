@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E1514">
+<title>Бронирование ПК</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/telegram.css">
+</head>
+<body>
+<div class="stage">
+  <div class="phone"><div class="notch"></div><div class="screen" id="screen">
+    <div class="sbar"><span id="sbClock">12:00</span><span class="ic"><svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" stroke="currentColor" fill="none" opacity=".5"/><rect x="2" y="2" width="17" height="8" rx="2" fill="currentColor"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".5"/></svg></span></div>
+    <div class="chat" id="chat">
+      <div class="chat-h"><span class="cbk" data-ic="back:26"></span><div class="ava" data-ic="pad:22"></div><div class="grow"><b id="botName">Бронь ПК</b><span id="botSub">бот</span></div><span data-ic="list:22"></span></div>
+      <div class="msgs" id="msgs"></div>
+      <div class="compose"><button class="menu-btn" id="menuBtn"></button><div class="in" id="cIn">Сообщение</div></div>
+    </div>
+    <div class="mini" id="mini">
+      <div class="mhdr"><button class="l" id="hL"></button><div class="c"><b id="mName">Бронь ПК</b><span id="hSub">мини-приложение</span></div><button class="r" id="hR" aria-label="Меню"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button></div>
+      <div class="view" id="view"></div>
+      <button class="mbtn" id="mbtn"></button>
+    </div>
+    <div class="toast" id="toast"><div class="ava" data-ic="pad:20"></div><div><b id="tName">Бронь ПК</b><span id="toastT"></span></div></div>
+    <div class="sback" id="sback"></div><div class="sheet" id="sheet"></div>
+    <div class="pback" id="pback"><div class="popup" id="popup"></div></div>
+  </div></div>
+</div>
+
+<script src="js/shared/storage.js"></script>
+<script src="js/shared/images.js"></script>
+<script src="js/shared/kit.js"></script>
+<script src="assets/models/models.js"></script>
+<script src="js/vendor/hall3d.bundle.js"></script>
+<script src="js/telegram/telegram-api.js"></script>
+<script src="js/telegram/data.js"></script>
+<script src="js/telegram/bot-chat.js"></script>
+<script src="js/telegram/navigation.js"></script>
+<script src="js/telegram/screens.js"></script>
+<script src="js/telegram/language-theme.js"></script>
+<script src="js/telegram/start.js"></script>
+</body>
+</html>
